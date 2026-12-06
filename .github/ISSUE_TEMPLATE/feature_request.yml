@@ -1,0 +1,30 @@
+name: 기능 제안
+description: 새 기능이나 개선 아이디어를 제안해 주세요
+title: "[제안] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 제안 내용
+      description: 어떤 기능인지 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 왜 필요한가요?
+      description: 플레이어나 개발에 어떤 도움이 되는지 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: design
+    attributes:
+      label: 관련 기획서 항목
+      description: 기획서에 관련된 섹션이 있으면 적어 주세요.
+      placeholder: "예: 5. 개인 섬과 수족관"
+  - type: textarea
+    id: notes
+    attributes:
+      label: 참고 자료
+      description: 참고할 게임, 이미지, 스케치 등이 있으면 첨부해 주세요.

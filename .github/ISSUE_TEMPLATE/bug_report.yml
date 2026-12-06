@@ -1,0 +1,55 @@
+name: 버그 제보
+description: 게임이나 코드에서 잘못 동작하는 부분을 알려 주세요
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 어떤 문제인가요?
+      description: 무엇이 잘못됐는지 짧게 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 방법
+      description: 문제가 생기기까지의 순서를 적어 주세요.
+      placeholder: |
+        1. 판매 NPC에게 간다
+        2. '모두 판매'를 누른다
+        3. 골드가 늘지 않는다
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 원래 기대한 동작
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: 어디서 발생했나요?
+      options:
+        - 로블록스 스튜디오 (Play 테스트)
+        - 실제 게임 서버
+        - 둘 다
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 기기
+      multiple: true
+      options:
+        - PC
+        - 모바일
+        - 태블릿
+        - 콘솔
+  - type: textarea
+    id: logs
+    attributes:
+      label: 스크린샷 / 출력 창 오류
+      description: 스튜디오 출력 창(View → Output)의 빨간 오류가 있으면 붙여 넣어 주세요.
+      render: text
